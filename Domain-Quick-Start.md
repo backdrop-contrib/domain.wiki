@@ -4,57 +4,52 @@ This is a Quick Start Guide for using the Domain Access suite of modules.
 
 For full documentation, see INSTALL.txt and README.txt
 
-INSTALLATION INSTRUCTIONS
+## Installation Instructions
 
-1. Before proceeding, you must install and configure Backdrop without installing this module.
+1. First, you must install and configure Backdrop without installing this module.
 
     Note that you only need one settings directory and file.
 
 2. Download and unpack the module into your modules directory.
 
-    Note the path to this directory, it is normally: '/modules/domain'
+3. Add the following lines to the settings.php file using the path to the module based on your site configuration. These lines must appear in the settings.php after the declaration for $databases and may be placed at the end of the settings.php file. 
 
-3. Add the following four lines of code to your settings.php file:
+> /**
+>  * Add the domain module setup routine.
+>  */
+> include BACKDROP_ROOT . '/modules/domain/settings.inc';
 
-/**
- * Add the domain module setup routine.
- */
-include BACKDROP_ROOT . '/modules/domain/settings.inc';
+See INSTALL.txt for further help.
 
-    NOTE: You may need to alter the file path above based on your
-    site configuration.  See INSTALL.txt for further help.
+NOTE: If you perform a Backdrop core major version upgrade, you must remove these lines from settings.php.  See UPGRADE.txt for details.
 
-    IMPORTANT: You must add these lines to settings.php after the
-    $databases. Normally, you should add these lines to the end of the
-    settings.php file.
 
-    NOTE: If you perform a Backdrop core major version upgrade, you must
-    remove these lines from settings.php.  See UPGRADE.txt for details.
+## Enable the Domain Access module.
 
-4. Go to Admin > Modules.  There you will see the Domain module group.
+Only enable the Domain Access module to start.
 
-    Only enable the Domain Access module.
+### Rebuild content access permissions.
 
-    Submit the configuration changes to your modules.
+Go the Status Report to confirm need to rebuild permissions and to do it.
 
-5. Rebuild content access permissions as instructed.
 
-6. Configure permissions for the module, normally you will give your
-    site administrators the following permissions:
+### Configure user permissions for the module, based on site roles.
+
+Normally you will give your site administrators the following permissions:
 
     -- 'administer domains'
     -- 'set domain access'
 
-    If you intend to use access control for editors, you may wish to set
-    the following permissions:
+NOTE: Some of the permissions may be pre-configured for the site's administrative role.
+
+If you intend to use access control for editors, you may wish to set the following permissions:
 
     -- 'assign domain editors'
     -- 'edit domain content'
 
-    For more information see README.txt.
+For more information see README.txt.
 
-    NOTE: Some of these permissions may be pre-configured for the
-    site's administrative role.
+
 
 7. Read the main README.txt file for the Domain Access module.
 
