@@ -14,10 +14,12 @@ For full documentation, see INSTALL.txt and README.txt
 
 3. Add the following lines to the settings.php file using the path to the module based on your site configuration. These lines must appear in the settings.php after the declaration for $databases and may be placed at the end of the settings.php file. 
 
-> /**
->  * Add the domain module setup routine.
->  */
-> include BACKDROP_ROOT . '/modules/domain/settings.inc';
+```php
+/**
+ * Add the domain module setup routine.
+ */
+include BACKDROP_ROOT . '/modules/domain/settings.inc';
+```
 
 See INSTALL.txt for further help.
 
