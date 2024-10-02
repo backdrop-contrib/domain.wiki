@@ -1,4 +1,6 @@
-Welcome to the domain wiki!
+*Welcome to the domain wiki.
+
+Documentation pages can be added and edited.
 
 Please consider adding documentation pages here. 
 
