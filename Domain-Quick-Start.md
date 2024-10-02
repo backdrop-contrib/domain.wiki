@@ -59,9 +59,9 @@ The Domain Access suite contains a number of optional helper modules. You do not
 
 Each of the modules has its own INSTALL.txt and README.txt files. Please read them carefully before activating them.
 
-## Using Bee
+## Using Bee to install domain module
 
-When using bee to install, include the URI for your site and the full path to the installation, as below:
+When using bee to install the domain module include the URI for your site and the full path to the installation as below:
 
   `bee pm-enable domain --site=example.com/optional_subdirectory`
 
