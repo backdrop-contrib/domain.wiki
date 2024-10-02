@@ -49,35 +49,28 @@ If you intend to use access control for editors, you may wish to set the followi
 
 For more information see README.txt.
 
+## Configure Domain module
 
+Go to `Admin > Structure > Domain` to configure the module.
 
-7. Read the main README.txt file for the Domain Access module.
+Now you are ready to explore the options available to you.
 
-8. Go to Admin > Structure > Domain and configure the module.
+The Domain Access suite contains a number of optional helper modules. You do not need to use any of these modules, but they may add desirable features.
 
-9. Now you are ready to explore the options available to you.
+Each of the modules has its own INSTALL.txt and README.txt files. Please read them carefully before activating them.
 
-    The Domain Access suite contains a number of optional helper
-    modules.  You do not need to use any of these modules, but
-    they may add desirable features.
+## Using Bee
 
-    Each of the modules has its own INSTALL.txt and README.txt files.
-    Please read them carefully before activating them.
+When using bee to install, include the URI for your site and the full path to the installation, as below:
 
-----
-USING BEE
-
-NOTE: When using bee to install, it is proper to pass the URI value for your
-site. Include the full path to the installation, as below:
-
-  bee pm-enable domain --site=example.com/optional_subdirectory
+  `bee pm-enable domain --site=example.com/optional_subdirectory`
 
 Then rebuild node access tables:
 
-  bee ev "node_access_rebuild();"
+  `bee ev "node_access_rebuild();"`
 
 Also clear all caches:
 
-  bee cache-clear
+  `bee cache-clear`
 
 When prompted, select option [0].
