@@ -12,6 +12,8 @@ For full documentation, see INSTALL.txt and README.txt
 
 2. Download and unpack the module into your modules directory.
 
+This may be the default `/modules/domain` or a variation like `/modules/contrib/domain`.
+
 3. Add the following lines to the settings.php file using the path to the module based on your site configuration. These lines must appear in the settings.php after the declaration for $databases and may be placed at the end of the settings.php file. 
 
 ```php
