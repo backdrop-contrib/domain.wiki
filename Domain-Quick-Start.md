@@ -8,7 +8,7 @@ For full documentation, see INSTALL.txt and README.txt
 
 1. First, you must install and configure Backdrop without installing this module.
 
-    Note that you only need one settings directory and file.
+    You do not need extra sites directory or files and only one `settings.php` or `settings.local.php` file.
 
 2. Download and unpack the module into your modules directory.
 
