@@ -1,1 +1,0 @@
-Instructions on how to add a second domain to a DDev instance can be [found here](https://ddev.readthedocs.io/en/latest/users/extend/additional-hostnames/). 
