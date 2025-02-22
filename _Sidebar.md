@@ -3,8 +3,8 @@
 
 <details>
 <summary>3. Quick Start</summary>
-[Domain Quick Start Install](https://github.com/backdrop-contrib/domain/wiki/2.-Domain-Quick-Start-Install)
-[Domain Install Detailed](https://github.com/backdrop-contrib/domain/wiki/2a.-Domain-Install-Detailed)
+* [Domain Quick Start Install](https://github.com/backdrop-contrib/domain/wiki/2.-Domain-Quick-Start-Install)
+* [Domain Install Detailed](https://github.com/backdrop-contrib/domain/wiki/2a.-Domain-Install-Detailed)
 </details>
 
 4. [Domain module configuration](https://github.com/backdrop-contrib/domain/wiki/3.-Domain-module-configuration)
