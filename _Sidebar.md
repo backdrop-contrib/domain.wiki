@@ -7,6 +7,7 @@
 [Domain Install Detailed](https://github.com/backdrop-contrib/domain/wiki/2a.-Domain-Install-Detailed)
 </details>
 3. [Domain module configuration](https://github.com/backdrop-contrib/domain/wiki/3.-Domain-module-configuration)
+
 <details>
 <summary>4. Domain Helper Modules</summary>
 [Domain Helper Modules](https://github.com/backdrop-contrib/domain/wiki/4.-Domain-Helper-Modules)
